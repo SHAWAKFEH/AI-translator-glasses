@@ -1,0 +1,13 @@
+pvleopard
+pyaudio
+webrtcvad
+numpy
+requests
+luma.oled
+luma.core
+Pillow
+vosk
+sounddevice
+
+# Optional: only needed when running on actual Raspberry Pi hardware
+# RPi.GPIO

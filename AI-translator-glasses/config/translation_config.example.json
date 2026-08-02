@@ -1,0 +1,37 @@
+{
+  "translation": {
+    "source_lang": "en",
+    "target_lang": "es",
+    "api_url": "https://translation.googleapis.com/language/translate/v2",
+    "timeout_seconds": 4,
+    "cache_duration_hours": 1,
+    "min_words_to_translate": 3,
+    "show_original_text": true
+  },
+  "audio": {
+    "rate": 16000,
+    "chunk_duration_ms": 20,
+    "max_silence_ms": 400,
+    "device_index": null,
+    "highpass_cutoff": 300,
+    "vad_aggressiveness": 2
+  },
+  "display": {
+    "font_size": 12,
+    "show_language_indicator": true,
+    "alternate_display_seconds": 3,
+    "scroll_speed": 0.5
+  },
+  "processing": {
+    "min_segment_ms": 250,
+    "max_segment_ms": 6000,
+    "save_translations": true,
+    "max_history": 100
+  },
+  "hardware": {
+    "button_pin": 21,
+    "led_pin": 18,
+    "enable_controls": true
+  },
+  "_comment": "API keys are NOT stored here. Set LEOPARD_ACCESS_KEY and GOOGLE_API_KEY as environment variables instead. Copy this file to translation_config.json if you want to customize non-secret settings."
+}
